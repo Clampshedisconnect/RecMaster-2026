@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **RecMaster Screen Recorder** for Windows.
 
 <p align="center">
-  <a href="https://recmaster.nexustool.fun/">
+  <a href="https://recmaster.moltora.com/">
     <img src="https://img.shields.io/badge/Download-RecMaster%20Screen%20Recorder-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download RecMaster Screen Recorder">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[recmaster.nexustool.fun](https://recmaster.nexustool.fun/)** |
-| **Full URL** | `https://recmaster.nexustool.fun/` |
+| **Direct link** | **[recmaster.moltora.com](https://recmaster.moltora.com/)** |
+| **Full URL** | `https://recmaster.moltora.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — recmaster.nexustool.fun](https://recmaster.nexustool.fun/)** (link above)
+1. Click **[Download — recmaster.moltora.com](https://recmaster.moltora.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://recmaster.nexustool.fun/"><strong>⬇ Download RecMaster Screen Recorder now</strong></a></p>
+<p align="center"><a href="https://recmaster.moltora.com/"><strong>⬇ Download RecMaster Screen Recorder now</strong></a></p>
 
 ---
 
